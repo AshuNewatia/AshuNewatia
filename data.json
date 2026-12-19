@@ -1,0 +1,58 @@
+{
+  "name": "Ashu Newatia",
+  "title": "B.TECH CSE / IIT INDORE",
+  "bio": "Building real-time products and intelligent interfaces.",
+  "roles": [
+    "WEB DEV DOMAIN LEAD / GDG IIT INDORE",
+    "COORDINATOR / CSESA",
+    "CODEFORCES / COMPETITIVE PROGRAMMING"
+  ],
+  "stack": {
+    "LANGUAGES": [
+      "C++",
+      "TypeScript",
+      "Python",
+      "JavaScript"
+    ],
+    "WEB": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "MongoDB",
+      "PostgreSQL"
+    ],
+    "REAL-TIME": [
+      "LiveKit",
+      "WebRTC",
+      "Socket.IO",
+      "Deepgram",
+      "Cartesia"
+    ]
+  },
+  "projects": [
+    {
+      "name": "CAMPUSFLOW",
+      "summary": "Real-time collaboration with two-way GitHub issue sync.",
+      "tag": "IITISoC '26 \u00b7 3rd place",
+      "tech": "MERN / Socket.IO / Octokit",
+      "url": "https://github.com/AshuNewatia/SoC"
+    },
+    {
+      "name": "VOICE AGENT",
+      "summary": "A real-time AI voice terminal for natural conversations.",
+      "tag": "VOICE AI",
+      "tech": "LiveKit / Deepgram / Gemma-4 / Cartesia",
+      "url": "https://github.com/AshuNewatia/Live-Voice-Agent"
+    },
+    {
+      "name": "INSTIBUS",
+      "summary": "Campus transit, trip bookings and seat availability.",
+      "tag": "CAMPUS TRANSPORT",
+      "tech": "Next.js / PostgreSQL",
+      "url": "https://github.com/AshuNewatia/Instibus"
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/ashunewatia23/",
+  "github": "https://github.com/AshuNewatia",
+  "repository": "AshuNewatia/AshuNewatia"
+}
