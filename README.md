@@ -137,15 +137,15 @@
 
 <!-- GITHUB-TELEMETRY:START -->
 
+<p align="center">
+  <a href="https://github.com/AshuNewatia#overview">
+    <img src="./assets/signal.svg" width="100%" alt="506 contributions and 87 active days in the last year, 10 original public repositories, 1 stars, 6 followers" />
+  </a>
+</p>
+
 <div align="center">
 
-### ⚡ 487 contributions in the last year &nbsp; · &nbsp; 74 active days
-
-**5** original public repositories &nbsp; / &nbsp; **4** followers
-
-<sub>Last 365 UTC dates · updated 19 Nov 2026 · 04:14 UTC · GitHub GraphQL API</sub>
-
-[View GitHub’s contribution calendar ↗](https://github.com/AshuNewatia#overview)
+<sub>**506** contributions · **87** active days · **10** original public repositories &nbsp; / &nbsp; **1** stars &nbsp; / &nbsp; **6** followers · last 365 UTC dates · updated 19 Dec 2026 · 17:09 UTC · GitHub GraphQL API</sub>
 
 </div>
 
