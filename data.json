@@ -33,7 +33,7 @@
     {
       "name": "CAMPUSFLOW",
       "summary": "Real-time collaboration with two-way GitHub issue sync.",
-      "tag": "IITISoC '26 \u00b7 3rd place",
+      "tag": "IITISoC '26 · 3rd place",
       "tech": "MERN / Socket.IO / Octokit",
       "url": "https://github.com/AshuNewatia/SoC"
     },
@@ -54,5 +54,6 @@
   ],
   "linkedin": "https://www.linkedin.com/in/ashunewatia23/",
   "github": "https://github.com/AshuNewatia",
-  "repository": "AshuNewatia/AshuNewatia"
+  "repository": "AshuNewatia/AshuNewatia",
+  "portfolio": "https://ashunewatia.is-a.dev/"
 }

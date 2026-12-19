@@ -14,10 +14,12 @@ def check(condition, message):
 
 def main():
     data = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
-    for key in ("name", "title", "bio", "github", "linkedin"):
+    for key in ("name", "title", "bio", "github", "linkedin", "portfolio"):
         check(isinstance(data.get(key), str) and data[key].strip(), f"data.json: {key} is present")
     repository = data.get("repository", "")
     check(bool(re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository)), "data.json: repository uses OWNER/REPOSITORY format")
+    portfolio = data["portfolio"]
+    check(bool(re.fullmatch(r"https://[^\s<>]+", portfolio)), "data.json: portfolio is a valid HTTPS URL")
     check(len(data.get("roles", [])) == 3, "Profile has exactly three roles")
     check(len(data.get("projects", [])) == 3, "Three featured projects are configured")
     for project in data["projects"]:
@@ -38,6 +40,8 @@ def main():
     check(readme.count("<!-- GITHUB-TELEMETRY:END -->") == 1, "README has one telemetry end marker")
     expected_badge = f"https://github.com/{repository}/actions/workflows/profile.yml/badge.svg"
     check(expected_badge in readme, "README workflow badge points to the profile repository")
+    check(portfolio in readme, "README contains the configured portfolio link")
+    check('href="' + portfolio + '"' in readme, "README has a clickable portfolio destination")
     for image_src in re.findall(r"<img\b[^>]*?src=['\"]([^'\"]+)['\"]", readme, flags=re.IGNORECASE | re.DOTALL):
         if image_src.startswith(("./", "assets/")):
             local_asset = ROOT / image_src.removeprefix("./")

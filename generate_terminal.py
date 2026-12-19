@@ -185,6 +185,7 @@ def render_readme(data):
 
     github = html_text(safe_url(data["github"]))
     linkedin = html_text(safe_url(data["linkedin"]))
+    portfolio = html_text(safe_url(data["portfolio"]))
     repository = data.get("repository", DEFAULT_REPOSITORY).strip()
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
         raise ValueError("repository must use the OWNER/REPOSITORY format")
@@ -241,6 +242,8 @@ def render_readme(data):
   &nbsp; ✦ &nbsp;
   <a href="{linkedin}">[ LINKEDIN ↗ ]</a>
   &nbsp; ✦ &nbsp;
+  <a href="{portfolio}">[ PORTFOLIO ↗ ]</a>
+  &nbsp; ✦ &nbsp;
   <a href="{workflow_url}">
     <img src="{workflow_badge_url}"
          alt="Cyberpunk profile system diagnostics" />
@@ -278,6 +281,12 @@ def render_readme(data):
     <img
       src="https://img.shields.io/badge/LINKEDIN-CONNECT-000000?style=for-the-badge&amp;logo=linkedin&amp;logoColor=ff0055&amp;labelColor=09090b&amp;color=4d001a"
       alt="LinkedIn profile"
+    />
+  </a>
+  <a href="{portfolio}">
+    <img
+      src="https://img.shields.io/badge/PORTFOLIO-ENTER_SYSTEM-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=00ffcc&amp;labelColor=09090b&amp;color=003d32"
+      alt="Open portfolio website"
     />
   </a>
 </p>
@@ -342,6 +351,8 @@ def render_readme(data):
 
 <p align="center">
   <a href="{linkedin}">[ INITIATE CONTACT ↗ ]</a>
+  &nbsp; / &nbsp;
+  <a href="{portfolio}">[ ENTER PORTFOLIO ↗ ]</a>
   &nbsp; / &nbsp;
   <a href="{github}?tab=repositories">[ EXPLORE PROJECTS ↗ ]</a>
 </p>
