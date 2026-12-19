@@ -19,6 +19,8 @@
   &nbsp; ✦ &nbsp;
   <a href="https://www.linkedin.com/in/ashunewatia23/">[ LINKEDIN ↗ ]</a>
   &nbsp; ✦ &nbsp;
+  <a href="https://ashunewatia.is-a.dev/">[ PORTFOLIO ↗ ]</a>
+  &nbsp; ✦ &nbsp;
   <a href="https://github.com/AshuNewatia/AshuNewatia/actions/workflows/profile.yml">
     <img src="https://github.com/AshuNewatia/AshuNewatia/actions/workflows/profile.yml/badge.svg"
          alt="Cyberpunk profile system diagnostics" />
@@ -59,6 +61,12 @@
     <img
       src="https://img.shields.io/badge/LINKEDIN-CONNECT-000000?style=for-the-badge&amp;logo=linkedin&amp;logoColor=ff0055&amp;labelColor=09090b&amp;color=4d001a"
       alt="LinkedIn profile"
+    />
+  </a>
+  <a href="https://ashunewatia.is-a.dev/">
+    <img
+      src="https://img.shields.io/badge/PORTFOLIO-ENTER_SYSTEM-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=00ffcc&amp;labelColor=09090b&amp;color=003d32"
+      alt="Open portfolio website"
     />
   </a>
 </p>
@@ -129,15 +137,15 @@
 
 <!-- GITHUB-TELEMETRY:START -->
 
-<p align="center">
-  <a href="https://github.com/AshuNewatia#overview">
-    <img src="./assets/signal.svg" width="100%" alt="505 contributions and 87 active days in the last year, 10 original public repositories, 1 stars, 6 followers" />
-  </a>
-</p>
-
 <div align="center">
 
-<sub>**505** contributions · **87** active days · **10** original public repositories &nbsp; / &nbsp; **1** stars &nbsp; / &nbsp; **6** followers · last 365 UTC dates · updated 19 Dec 2026 · 15:04 UTC · GitHub GraphQL API</sub>
+### ⚡ 487 contributions in the last year &nbsp; · &nbsp; 74 active days
+
+**5** original public repositories &nbsp; / &nbsp; **4** followers
+
+<sub>Last 365 UTC dates · updated 19 Nov 2026 · 04:14 UTC · GitHub GraphQL API</sub>
+
+[View GitHub’s contribution calendar ↗](https://github.com/AshuNewatia#overview)
 
 </div>
 
@@ -165,6 +173,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ashunewatia23/">[ INITIATE CONTACT ↗ ]</a>
+  &nbsp; / &nbsp;
+  <a href="https://ashunewatia.is-a.dev/">[ ENTER PORTFOLIO ↗ ]</a>
   &nbsp; / &nbsp;
   <a href="https://github.com/AshuNewatia?tab=repositories">[ EXPLORE PROJECTS ↗ ]</a>
 </p>

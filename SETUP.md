@@ -17,3 +17,8 @@
 The old duplicate `.github/workflows/generate-terminal.yml` has been removed so only one workflow writes generated profile assets. If copying over an older version, delete the old unused files: `assets/analytics.svg`, `assets/circuit.svg`, `assets/header.svg`, `assets/hero.svg`, `assets/language-signal.svg`, `assets/telemetry.json`, `assets/waneella.gif`, and `scripts/generate_art.py`. Copying files alone does not delete old files from Git.
 
 The activity counts cover the last 365 UTC dates. Repositories are public and exclude forks. Stars count stars on those original public repositories and are hidden when zero. The activity snapshot comes from GitHub GraphQL or the public contribution calendar fallback; private activity visibility depends on GitHub's settings and token access. Typing animation and technology icons use external services.
+
+
+### Portfolio link
+
+Set the `portfolio` field in `data.json` to your public HTTPS portfolio URL. The README generator renders it as a cyberpunk navigation link and profile badge, and diagnostics verify that the configured URL appears in the generated README.
