@@ -145,13 +145,13 @@
 
 <p align="center">
   <a href="https://github.com/AshuNewatia#overview">
-    <img src="./assets/signal.svg" width="100%" alt="500 contributions and 88 active days in the last year, 10 original public repositories, 1 stars, 6 followers" />
+    <img src="./assets/signal.svg" width="100%" alt="543 contributions and 90 active days in the last year, 10 original public repositories, 1 star, 7 followers" />
   </a>
 </p>
 
 <div align="center">
 
-<sub>**500** contributions · **88** active days · **10** original public repositories &nbsp; / &nbsp; **1** stars &nbsp; / &nbsp; **6** followers · last 365 UTC dates · updated 23 Dec 2026 · 02:38 UTC · GitHub GraphQL API</sub>
+<sub>**543** contributions · **90** active days · **10** original public repositories &nbsp; / &nbsp; **1** star &nbsp; / &nbsp; **7** followers · last 365 UTC dates · updated 23 Dec 2026 · 14:57 UTC · GitHub GraphQL API</sub>
 
 </div>
 
